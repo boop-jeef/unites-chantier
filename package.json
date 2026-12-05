@@ -1,0 +1,36 @@
+{
+  "name": "unites-chantier",
+  "version": "1.0.0",
+  "description": "Conversions d'unités de chantier (longueur, surface, volume, masse, pente, chutes) pour le bâtiment. Sans dépendance.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "construction",
+    "batiment",
+    "btp",
+    "chantier",
+    "unites",
+    "conversion",
+    "metre",
+    "suisse",
+    "bau",
+    "baustelle"
+  ],
+  "homepage": "https://art-construction.ch/outils/",
+  "license": "MIT",
+  "author": "Art Construction (https://art-construction.ch/)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boop-jeef/unites-chantier.git"
+  },
+  "bugs": {
+    "url": "https://github.com/boop-jeef/unites-chantier/issues"
+  }
+}

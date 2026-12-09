@@ -7,7 +7,7 @@ Publiée par [Art Construction](https://art-construction.ch/), éditeur suisse d
 ## Installation
 
 ```
-npm install github:boop-jeef/unites-chantier
+npm install unites-chantier
 ```
 
 ## Utilisation
